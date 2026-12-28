@@ -1,0 +1,6 @@
+{
+  "name": "Aether",
+  "description": "Autonomous voice-first Android AI assistant with live screen intelligence, multi-provider agent engine (Antigravity, Claude, Codex, OpenCode, DeepSeek Harness), MCP server manager, Accessibility/ADB/Shizuku automation, and floating orb.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

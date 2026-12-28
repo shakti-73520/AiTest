@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aether</string>
+    <string name="accessibility_service_description">Aether uses Android Accessibility only when you enable it to read screen elements, perform authorized taps, scrolls, and text input, and verify autonomous task steps on your behalf.</string>
+    <string name="notification_channel_live_name">Aether Live Session</string>
+    <string name="notification_channel_live_desc">Shows when live screen sharing or voice session is active, with immediate Pause and Stop controls.</string>
+    <string name="notification_channel_orb_name">Aether Floating Assistant</string>
+    <string name="notification_channel_orb_desc">Keeps the draggable Aether orb available over other apps.</string>
+    <string name="quick_tile_label">Ask Aether</string>
+    <string name="shortcut_voice_short">Voice</string>
+    <string name="shortcut_voice_long">Start Aether Voice</string>
+    <string name="shortcut_live_short">Live Screen</string>
+    <string name="shortcut_live_long">Start Live Screen Session</string>
+    <string name="error_no_network">Network unavailable. Check your connection and try again.</string>
+</resources>
